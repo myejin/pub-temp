@@ -1,301 +1,32 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-11-30T01:53:18.337Z",
+  "generatedAt": "2026-12-01T09:20:37.589Z",
   "events": [
     {
-      "id": "seoul-21c38198d244",
-      "title": "[서울문화재단] 문학으로 모이는 방법들 2026 [한국문학, 위기를 대하는 태도]",
+      "id": "seoul-a0605e758e96",
+      "title": "[서초문화재단] 2026 심산영화관 [러브스토리]",
       "region": "서울",
-      "place": "서울문화예술교육센터 용산",
-      "startDate": "2026-11-30",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "서울시민 누구나",
+      "place": "반포심산아트홀",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "fee": "전석무료",
+      "target": "15세 이상 관람가",
       "source": {
-        "url": "https://culture.seoul.go.https//forms.gle/J7feUcyLXHRe8U9R9"
+        "url": "https://www.seochocf.or.kr/site/main/seocho/show/view?show_idx=935"
       },
       "credit": "서울문화포털"
     },
     {
-      "id": "seoul-74ad71d8bfcf",
-      "title": "[한국양성평등교육진흥원] 올해 마지막 DEI 행사! [기업 맞춤형 다양성 교육 성과 워크숍]",
+      "id": "seoul-01a3796e90ba",
+      "title": "임준형의 대금 독주회 [영산會上]",
       "region": "서울",
-      "place": "한국프레스센터 매화홀",
-      "startDate": "2026-11-30",
-      "endDate": "2026-11-30",
-      "fee": "-",
-      "target": "누구나",
+      "place": "국립국악원 풍류사랑방",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "fee": "전석초대",
+      "target": "초등학생이상 입장가능",
       "source": {
-        "url": "https://kigepe-dei.kr/"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "yeyak-S261016105457218421",
-      "title": "(11월)★디폼블럭키트 증정★금천 순이의 집 [구로공단 노동자생활체험관] 못난이 인형 디폼블럭 만들기 체험",
-      "region": "서울",
-      "place": "금천 순이의 집 [구로공단 노동자생활체험관]",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-30",
-      "time": "11:00~16:30",
-      "applyEnd": "2026-11-30",
-      "fee": "무료",
-      "target": "제한없음(미취학 아동은 보호자 동반 필수 입니다.)",
-      "text": "접수 11.27~11.30 (서울시 공공서비스예약)\n☞ ☞ gchistory.kr ☜☜\n☞☞ instagram ☜☜\n금천 순이의 집 [구로공단 노동자생활체험관] 안내\n서울미래유산 2014-008 , 교육기부 진로체험기관 인증 3508\n1960년대 후반부터 90년대까지 구로공단에서 일을 했던 노동자들이 기거했던 쪽방(벌집)을 복원(재현)한 뒤,\n관람객으로 하여금 당시 노동자들의 퇴근 후 생활상을 직접 체험할 수 있도록 조성함으로써, 대한민국 산업화와\n민주화에 크게 기여한 구로공단 노동자들의 공로를 기념하고, 후대에 전할 목적으로 설립되었습니다.\n* 체험일시 : 월~금\n* 체험시간 : 11:00 ~ 11:30(1회차)\n* 체 험 료 : 무료\n* 기타 사항은 체험관 02-830-8426으로 전화 문의 바랍니다.\n못난이 인형 디폼블럭 만들기체험\n> 신청대상 : 제한 없음 (미취학 아동의 경우 보호자 동반 필수)\n> 신청인원 : 회차당 최대 20명\n* 10명 이상의 단체의 경우 유선으로 연락주시면 인원, 시간, 일자 등 조율 가능합니다.\n> 프로그램 : 체험관안내 + 동영상시청 + AR체험프로그램 + 못난이 인형 디폼블럭 만들기\n( 7세 이하의 경우 디폼블럭 제작시…",
-      "source": {
-        "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261016105457218421"
-      },
-      "credit": "서울시 공공서비스예약"
-    },
-    {
-      "id": "seoul-59abaf7c1ffa",
-      "title": "[구립증산도서관] 유아 미술 책놀이 [냠냠 그림책 미술놀이]",
-      "region": "서울",
-      "place": "구립증산도서관 지하 문화강좌실",
-      "startDate": "2026-11-23",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "유아",
-      "source": {
-        "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=234168&manageCd=MB&searchTarget=&searchStatus=OPEN"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-cca60db0ae6c",
-      "title": "정선경 개인전 [길을 따라서 Along the Way]",
-      "region": "서울",
-      "place": "피노크",
-      "startDate": "2026-11-21",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "누구나",
-      "source": {
-        "url": "https://www.finork.kr/board/gallery/read.html?no=987&board_no=5"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-2f10a771e9ab",
-      "title": "[구립증산도서관] 11월 미니멀 북큐레이션 [달마다, 나를 아끼는 습관] '마음에도 휴식이 필요해'",
-      "region": "서울",
-      "place": "2층 종합자료실",
-      "startDate": "2026-11-05",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "누구나",
-      "source": {
-        "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=235289&manageCd=MB&searchTarget=&searchStatus=OPEN"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-2aadc7a75496",
-      "title": "[서울문화재단] 무대를 꿈꾸는 예술가들을 위한 6개의 창작 클래스",
-      "region": "서울",
-      "place": "서울거리예술창작센터 연습실",
-      "startDate": "2026-11-02",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "공연예술 창작자 및 관심자 누구나",
-      "source": {
-        "url": "https://www.sfac.or.kr/artspace/artspace/streetArts_notice.do?cbIdx=984&bcIdx=138984&type="
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-c1cd52efc4fe",
-      "title": "[구립증산도서관] 2026년 11월 북인사이트 : SF",
-      "region": "서울",
-      "place": "구립증산도서관 종합자료실 앞",
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "누구나",
-      "source": {
-        "url": "https://www.eplib.or.kr/jslib/program/eventLectureDetail.do?searchStatus=OPEN&lectureIdx=234649"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-62ac7e370018",
-      "title": "[구립증산도서관] 2026년 11월 자녀교육 특성화 온라인 북큐레이션 [부모의 한 장이 아이의 한 걸음으로…",
-      "region": "서울",
-      "place": "구립증산도서관 홈페이지",
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "누구나",
-      "source": {
-        "url": "https://www.eplib.or.kr/jslib/menu/10486/program/30113/curationDetail.do?currentPageNo=1&curationIdx=234395&manageCd=MB"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-fad185edf0c3",
-      "title": "[구립증산도서관] 가족열람실 11월 북큐레이션 [같이 만나자, 우주]",
-      "region": "서울",
-      "place": "구립증산도서관 3층 가족열람실",
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "도서관 이용자 누구나",
-      "source": {
-        "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=234632&manageCd=MB&searchTarget=&searchStatus=OPEN"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-ddf4ce0308ae",
-      "title": "[구립증산도서관] 어린이열람실 11월 북큐레이션 [책을 읽으면 음식이 궁금해져!]",
-      "region": "서울",
-      "place": "구립증산도서관 3층 어린이열람실",
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "어린이열람실 이용자 누구나",
-      "source": {
-        "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=234655&manageCd=MB&searchTarget=&searchStatus=OPEN"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-8ad0a9d39ab5",
-      "title": "[구립증산도서관] 온라인 북큐레이션 [어른이를 위한 그림책] 11월 : 메멘토 모리",
-      "region": "서울",
-      "place": "구립증산도서관",
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "누구나",
-      "source": {
-        "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=234357&manageCd=MB&searchTarget=&searchStatus=OPEN"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-7ac396831822",
-      "title": "[구산동도서관마을] 구산동도서관마을 개관 11주년 기념 행사",
-      "region": "서울",
-      "place": "구산동도서관마을 3층 힐링캠프",
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "누구나",
-      "source": {
-        "url": "https://www.eplib.or.kr/gsvlib/menu/11020/bbs/20001/bbsPostDetail.do?bbsPostIdx=232866&manageCd=MI"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-1e9375f15f14",
-      "title": "[마포구립서강도서관] 11월 문화프로그램 안내",
-      "region": "서울",
-      "place": "마포구립서강도서관",
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "프로그램별 상이",
-      "source": {
-        "url": "https://mplib.mapo.go.kr/sglib/MENU1199/PGM3028/eventDetail.do?currentPageNo=1&eventSn=13629"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-6ea137869419",
-      "title": "[송파 청년아티스트센터] 예술가와 함께하는 풍납 탐구 생활 11월 프로그램",
-      "region": "서울",
-      "place": "송파 청년아티스트센터 1층",
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-30",
-      "fee": "프로그램별 상이",
-      "target": "누구나",
-      "source": {
-        "url": "https://litt.ly/artistcenter_songpa"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-e037fdf738d9",
-      "title": "2026 아뜰리에 광화 세 번째 전시 [물드는 빛]",
-      "region": "서울",
-      "place": "세종문화회관 외벽 미디어파사드(지하철 5호선 광화문역)",
-      "startDate": "2026-09-01",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "누구나",
-      "source": {
-        "url": "https://www.instagram.com/p/Dch53fkgeBD/"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-7377b5f7ea8e",
-      "title": "2026 해치마당 미디어월 세 번째 전시 [순간의 흔적]",
-      "region": "서울",
-      "place": "해치마당 미디어월(지하철 5호선 광화문역 9번출구 경사로)",
-      "startDate": "2026-09-01",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "누구나",
-      "source": {
-        "url": "https://news.seoul.go.kr/culture/archives/534029?listPage=1"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-b8dbcd694755",
-      "title": "[서울시청] 제3회 서울조각페스티벌",
-      "region": "서울",
-      "place": "열린송현녹지광장, 뚝섬한강공원",
-      "startDate": "2026-08-29",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "누구나",
-      "source": {
-        "url": "https://artinseoul.kr/"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-da82ead2c2ac",
-      "title": "[이한열기념관] 6월 민주항쟁 39주년 기념 하반기 특별 전시 《이런 양심수》",
-      "region": "서울",
-      "place": "이한열기념관 3층 기획전시실",
-      "startDate": "2026-06-08",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "누구나",
-      "source": {
-        "url": "http://www.leememorial.or.kr/?tpf=memorial/plan_view&board_code=18&code=7178"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-91da7ef5e61d",
-      "title": "[서울시립 미술아카이브] 2026 서울시립 미술아카이브 대학연계프로그램 [오픈아카이브]",
-      "region": "서울",
-      "place": "서울시립 미술아카이브 모음동 3층 리서치랩",
-      "startDate": "2026-05-11",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "관련 전공 대학·대학원생",
-      "source": {
-        "url": "https://sema.seoul.go.kr/kr/whatson/event/detail?evtNo=1538786"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-ebf119afa50a",
-      "title": "[서울문화재단] 2026 서울문화예술교육 프로그램 [모아, 담아] 1차",
-      "region": "서울",
-      "place": "서울시내 전역",
-      "startDate": "2026-05-01",
-      "endDate": "2026-11-30",
-      "fee": "무료",
-      "target": "유아, 아동·청소년, 성인 누구나 *프로그램 별 상이",
-      "source": {
-        "url": "https://www.sfac.or.kr/opensquare/notice/notice_list.do?cbIdx=955&bcIdx=138206&type="
+        "url": "https://www.gugak.go.kr/site/program/performance/detail?menuid=&performance_id=397111"
       },
       "credit": "서울문화포털"
     },
@@ -341,6 +72,36 @@
       "text": "권순창 KWON Soon Chang, 2026 Solo Exhibition",
       "source": {
         "url": "https://www.galleryjone.com/211"
+      },
+      "credit": "서울문화포털"
+    },
+    {
+      "id": "seoul-dfc47bd2346d",
+      "title": "[2026공연봄날 공식선정작] 뮤지컬 [앤ANNE]",
+      "region": "서울",
+      "place": "구로아트밸리 예술극장",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-03",
+      "fee": "무료",
+      "performers": "극단 걸판",
+      "target": "청소년 및 청소년을 동반한 가족 관람객",
+      "source": {
+        "url": "https://www.springday.or.kr/niabbs5/inc.php?inc=sub2-2_list_img_in2&cat=%EB%AE%A4%EC%A7%80%EC%BB%AC&k_gubun2=2&kkno=bd4c9ab730f5513206b999ec0d90d1fb&gubun2=12"
+      },
+      "credit": "서울문화포털"
+    },
+    {
+      "id": "seoul-27615f5f47e5",
+      "title": "[2026공연봄날 공식선정작] 수상한 외갓집",
+      "region": "서울",
+      "place": "예림당 아트홀",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-03",
+      "fee": "무료",
+      "performers": "문화예술협동조합아이야",
+      "target": "청소년 및 청소년을 동반한 가족 관람객",
+      "source": {
+        "url": "https://www.springday.or.kr/niabbs5/inc.php?inc=sub2-2_list_img_in2&cat=%EC%97%B0%EA%B7%B9&k_gubun2=2&kkno=37a749d808e46495a8da1e5352d03cae&gubun2=12"
       },
       "credit": "서울문화포털"
     },
@@ -1073,6 +834,20 @@
       "credit": "서울문화포털"
     },
     {
+      "id": "seoul-4c4206806569",
+      "title": "[청소년극 단막극 연작] 동물X사람X공룡",
+      "region": "서울",
+      "place": "아르코꿈밭극장",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-13",
+      "fee": "전석 4만원(할인있음)",
+      "target": "어린이, 청소년 등 누구나",
+      "source": {
+        "url": "https://www.ntck.or.kr/ko/performance/info/257339"
+      },
+      "credit": "서울문화포털"
+    },
+    {
       "id": "seoul-df5b681f2a5e",
       "title": "2026 청와대 사랑채 국민화합 체험형 문화프로그램 [배우와 함께하는 참여형 전시 투어]",
       "region": "서울",
@@ -1796,6 +1571,36 @@
       "text": "숙명여자대학교 정영양자수박물관 《이음-확장》은 19세기 동아시아의 아름다운 조각보와 미국의 퀼트, 그리고 감각적인 현대 섬유 예술 작품들이 한자리에서 만나는 특별전입니다!",
       "source": {
         "url": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159358&menuNo=200009"
+      },
+      "credit": "서울문화포털"
+    },
+    {
+      "id": "seoul-df29945963ea",
+      "title": "[송파 청년아티스트센터] 예술가와 함께하는 풍납 탐구 생활 12월 프로그램",
+      "region": "서울",
+      "place": "송파 청년아티스트센터 1층",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "fee": "프로그램별 상이",
+      "target": "누구나",
+      "source": {
+        "url": "https://litt.ly/artistcenter_songpa"
+      },
+      "credit": "서울문화포털"
+    },
+    {
+      "id": "seoul-716198c1f9b8",
+      "title": "서은혜 작가를 포함한 14인의 발달장애 작가들과 함께하는 [아프리카 미술여행]",
+      "region": "서울",
+      "place": "서울시 강남구 가로수길 70-3, 아트강갤러리 1층, 2층",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "fee": "무료",
+      "performers": "서은혜 작가 포함 14인의 발달장애 작가들",
+      "target": "누구나",
+      "text": "한-아프리카 미술 교류전",
+      "source": {
+        "url": "https://www.instagram.com/p/DfmIfLNygOu/"
       },
       "credit": "서울문화포털"
     },
@@ -2614,108 +2419,6 @@
       "target": "누구나",
       "source": {
         "url": "https://archivist.kr/exi?m=gov&i=1795472053"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-a0605e758e96",
-      "title": "[서초문화재단] 2026 심산영화관 [러브스토리]",
-      "region": "서울",
-      "place": "반포심산아트홀",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "fee": "전석무료",
-      "target": "15세 이상 관람가",
-      "source": {
-        "url": "https://www.seochocf.or.kr/site/main/seocho/show/view?show_idx=935"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-01a3796e90ba",
-      "title": "임준형의 대금 독주회 [영산會上]",
-      "region": "서울",
-      "place": "국립국악원 풍류사랑방",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "fee": "전석초대",
-      "target": "초등학생이상 입장가능",
-      "source": {
-        "url": "https://www.gugak.go.kr/site/program/performance/detail?menuid=&performance_id=397111"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-dfc47bd2346d",
-      "title": "[2026공연봄날 공식선정작] 뮤지컬 [앤ANNE]",
-      "region": "서울",
-      "place": "구로아트밸리 예술극장",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-03",
-      "fee": "무료",
-      "performers": "극단 걸판",
-      "target": "청소년 및 청소년을 동반한 가족 관람객",
-      "source": {
-        "url": "https://www.springday.or.kr/niabbs5/inc.php?inc=sub2-2_list_img_in2&cat=%EB%AE%A4%EC%A7%80%EC%BB%AC&k_gubun2=2&kkno=bd4c9ab730f5513206b999ec0d90d1fb&gubun2=12"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-27615f5f47e5",
-      "title": "[2026공연봄날 공식선정작] 수상한 외갓집",
-      "region": "서울",
-      "place": "예림당 아트홀",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-03",
-      "fee": "무료",
-      "performers": "문화예술협동조합아이야",
-      "target": "청소년 및 청소년을 동반한 가족 관람객",
-      "source": {
-        "url": "https://www.springday.or.kr/niabbs5/inc.php?inc=sub2-2_list_img_in2&cat=%EC%97%B0%EA%B7%B9&k_gubun2=2&kkno=37a749d808e46495a8da1e5352d03cae&gubun2=12"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-4c4206806569",
-      "title": "[청소년극 단막극 연작] 동물X사람X공룡",
-      "region": "서울",
-      "place": "아르코꿈밭극장",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-13",
-      "fee": "전석 4만원(할인있음)",
-      "target": "어린이, 청소년 등 누구나",
-      "source": {
-        "url": "https://www.ntck.or.kr/ko/performance/info/257339"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-df29945963ea",
-      "title": "[송파 청년아티스트센터] 예술가와 함께하는 풍납 탐구 생활 12월 프로그램",
-      "region": "서울",
-      "place": "송파 청년아티스트센터 1층",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31",
-      "fee": "프로그램별 상이",
-      "target": "누구나",
-      "source": {
-        "url": "https://litt.ly/artistcenter_songpa"
-      },
-      "credit": "서울문화포털"
-    },
-    {
-      "id": "seoul-716198c1f9b8",
-      "title": "서은혜 작가를 포함한 14인의 발달장애 작가들과 함께하는 [아프리카 미술여행]",
-      "region": "서울",
-      "place": "서울시 강남구 가로수길 70-3, 아트강갤러리 1층, 2층",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31",
-      "fee": "무료",
-      "performers": "서은혜 작가 포함 14인의 발달장애 작가들",
-      "target": "누구나",
-      "text": "한-아프리카 미술 교류전",
-      "source": {
-        "url": "https://www.instagram.com/p/DfmIfLNygOu/"
       },
       "credit": "서울문화포털"
     },
